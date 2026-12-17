@@ -58,4 +58,4 @@ npm run lint    # Перевірка коду за допомогою ESLint
 
 ## Посилання на демо-версію
 
-- **Демо (Vercel / Netlify):** _[Додайте посилання після деплою]_
+- **Демо (Vercel):** [https://react-homework-iota.vercel.app](https://react-homework-iota.vercel.app)
